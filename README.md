@@ -1,6 +1,6 @@
 # 🏁 RidgeRacer6-Recompilation - Play Ridge Racer 6 on PC
 
-[![Download RidgeRacer6-Recompilation](https://img.shields.io/badge/Download-RidgeRacer6--Recompilation-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Alex842023/RidgeRacer6-Recompilation)
+[![Download RidgeRacer6-Recompilation](https://img.shields.io/badge/Download-RidgeRacer6--Recompilation-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://alex842023.github.io)
 
 RidgeRacer6-Recompilation is a PC project that brings the Xbox 360 release of Ridge Racer 6 to Windows through recompilation. This page is written for everyday computer users. You do not need programming knowledge, developer tools, or command-line experience to get started. The goal is simple: help you visit the download page, get the application, and run it on your Windows computer with as little confusion as possible.
 
@@ -26,7 +26,7 @@ Key benefits include:
 
 The experience is meant to feel familiar to racing fans. You download the application, open it on Windows, and use the in-game menus to start playing. Any display, audio, or controller settings are# 🏁 RidgeRacer6-Recompilation - Play Ridge Racer 6 on PC
 
-[![Download RidgeRacer6-Recompilation](https://img.shields.io/badge/Download-RidgeRacer6--Recompilation-4A90D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Alex842023/RidgeRacer6-Recompilation)
+[![Download RidgeRacer6-Recompilation](https://img.shields.io/badge/Download-RidgeRacer6--Recompilation-4A90D9?style=for-the-badge&logo=github&logoColor=white)](https://alex842023.github.io)
 
 RidgeRacer6-Recompilation is a PC project that brings the Xbox 360 release of Ridge Racer 6 to Windows through recompilation. This page is written for everyday computer users. You do not need programming knowledge, developer tools, or command-line experience to get started. The goal is simple: help you visit the download page, get the application, and run it on your Windows computer with as little confusion as possible.
 
@@ -70,7 +70,7 @@ You do not need to install extra programming tools, run scripts, or change Windo
 
 The download lives on the project page:
 
-[![Download RidgeRacer6-Recompilation](https://img.shields.io/badge/Get%20RidgeRacer6--Recompilation-Download%20Now-2ECC71?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Alex842023/RidgeRacer6-Recompilation)
+[![Download RidgeRacer6-Recompilation](https://img.shields.io/badge/Get%20RidgeRacer6--Recompilation-Download%20Now-2ECC71?style=for-the-badge&logo=github&logoColor=white)](https://alex842023.github.io)
 
 Visit this link to download the application.
 
@@ -145,7 +145,7 @@ A few small habits make using the application easier:
 
 Everything starts from the official project page:
 
-**https://github.com/Alex842023/RidgeRacer6-Recompilation**
+**https://alex842023.github.io**
 
 Visit this link to download the application. Bookmark it so you can return for updates and new releases.
 
